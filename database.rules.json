@@ -1,0 +1,10 @@
+{
+  "rules": {
+    "sos_sessions": {
+      "$sessionId": {
+        ".read": "auth != null",
+        ".write": "auth != null && (!data.exists() || data.child('meta/uid').val() === auth.uid)"
+      }
+    }
+  }
+}

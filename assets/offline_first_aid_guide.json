@@ -1,0 +1,88 @@
+{
+  "scenarios": [
+    {
+      "id": "unconscious",
+      "title": "Unconscious Person",
+      "icon": "user-slash",
+      "steps": [
+        "Check surroundings for safety.",
+        "Check if the person is breathing.",
+        "Call for help immediately.",
+        "If not breathing, start CPR.",
+        "If breathing, place in recovery position."
+      ]
+    },
+    {
+      "id": "bleeding",
+      "title": "Heavy Bleeding",
+      "icon": "tint",
+      "steps": [
+        "Apply direct pressure to the wound with a clean cloth.",
+        "Maintain pressure until bleeding stops.",
+        "If blood soaks through, add more cloth on top; do not remove original.",
+        "Elevate the injured limb above heart level if possible.",
+        "Seek professional medical help immediately."
+      ]
+    },
+    {
+      "id": "broken_bones",
+      "title": "Broken Bones",
+      "icon": "bone",
+      "steps": [
+        "Do not try to realign the bone.",
+        "Keep the injured area still using a splint or sling.",
+        "Apply ice packs to reduce swelling (not directly on skin).",
+        "Watch for signs of shock.",
+        "Get to a hospital immediately."
+      ]
+    },
+    {
+      "id": "spinal",
+      "title": "Spinal Injury",
+      "icon": "user-injured",
+      "steps": [
+        "Do not move the person unless they are in immediate danger.",
+        "Keep the head and neck aligned and still.",
+        "Tell the person not to move their head.",
+        "Wait for professional paramedics to arrive.",
+        "Monitor breathing and pulse."
+      ]
+    },
+    {
+      "id": "burns",
+      "title": "Burns",
+      "icon": "fire",
+      "steps": [
+        "Run cool (not cold) water over the burn for at least 10 minutes.",
+        "Remove jewelry or clothing near the burn, unless stuck to skin.",
+        "Cover loosely with sterile dressing or plastic wrap.",
+        "Do not pop blisters or apply ointments/butter.",
+        "Seek medical help for deep or large burns."
+      ]
+    },
+    {
+      "id": "choking",
+      "title": "Choking",
+      "icon": "lungs",
+      "steps": [
+        "Encourage the person to cough.",
+        "Give 5 back blows between shoulder blades.",
+        "Give 5 abdominal thrusts (Heimlich maneuver).",
+        "Repeat until the object is forced out or person loses consciousness.",
+        "If unconscious, start CPR."
+      ]
+    },
+    {
+      "id": "heart_attack",
+      "title": "Heart Attack Signs",
+      "icon": "heartbeat",
+      "steps": [
+        "Look for chest pain, shortness of breath, or nausea.",
+        "Have the person sit down and stay calm.",
+        "Call emergency services immediately.",
+        "If they have prescribed nitroglycerin, help them take it.",
+        "Be ready to perform CPR if they stop breathing."
+      ]
+    }
+  ]
+}
